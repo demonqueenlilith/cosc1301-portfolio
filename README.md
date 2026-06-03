@@ -12,3 +12,6 @@ My lab and project portfolio for COSC 1301 - Introduction to Computing
   to understand the stuff
                       
 ## Labs & Projects
+History of Computing Project Hub
+- - -
+https://cosc1301intro.wordpress.com
